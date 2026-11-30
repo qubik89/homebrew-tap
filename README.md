@@ -3,7 +3,7 @@
 Homebrew casks for [Mic Control](https://miccontrol.app/en/?ref=homebrew-tap),
 the free, open-source app that controls DJI wireless microphones (DJI Mic 3,
 Mic Mini) from the computer over USB. Source:
-[qubik89/DJIMic3](https://github.com/qubik89/DJIMic3).
+[qubik89/MicControl-APP](https://github.com/qubik89/MicControl-APP).
 
 ## Install
 

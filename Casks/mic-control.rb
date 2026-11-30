@@ -2,7 +2,7 @@ cask "mic-control" do
   version "1.7.0"
   sha256 "d6e379e9106b395fd70c55579b50da2edc50811502a6be1626be2b9649c7a0b0"
 
-  url "https://github.com/qubik89/DJIMic3/releases/download/v#{version}/DJI-Mic-Control_macOS_arm64.dmg"
+  url "https://github.com/qubik89/MicControl-APP/releases/download/v#{version}/DJI-Mic-Control_macOS_arm64.dmg"
   name "Mic Control"
   name "DJI Mic Control"
   desc "Control DJI wireless microphones from the computer over USB"
