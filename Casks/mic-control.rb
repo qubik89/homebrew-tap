@@ -1,6 +1,6 @@
 cask "mic-control" do
-  version "1.7.0"
-  sha256 "d6e379e9106b395fd70c55579b50da2edc50811502a6be1626be2b9649c7a0b0"
+  version "1.8.0"
+  sha256 "52f3302d265f492691638fb19fbed773aa3b330d53dff7afaae23780152eb7ec"
 
   url "https://github.com/qubik89/MicControl-APP/releases/download/v#{version}/DJI-Mic-Control_macOS_arm64.dmg"
   name "Mic Control"
